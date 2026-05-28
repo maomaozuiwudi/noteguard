@@ -1,0 +1,24 @@
+# 商业版文件（加密+许可）
+_loader.py
+build_obfuscated.py
+license_verify.py
+启动器.py
+笔记守密钥.py
+license.key
+
+# 构建产物
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# 测试临时文件
+test_license.py
+check_gaps.py
+build_replacements.py
+
+# IDE
+.idea/
+.vscode/
+*.swp
