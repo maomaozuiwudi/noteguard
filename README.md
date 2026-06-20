@@ -92,3 +92,6 @@ pip install pytesseract pillow
 ## 许可
 
 MIT License. 商业版含加密模块和许可证系统，联系微信：gongjumao123
+
+> 🤖 **更多AI工具与内容创作干货 → 关注小红书 @工具箱里的猫**  
+> 免费AI搜索推荐、内容合规技巧、效率神器推荐。
